@@ -1,7 +1,7 @@
 [project]
-name = "leadforge-backend"
+name = "parslead-backend"
 version = "0.1.0"
-description = "LeadForge backend API and background enrichment workers"
+description = "ParsLead backend API and background enrichment workers"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

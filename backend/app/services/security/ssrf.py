@@ -120,7 +120,7 @@ def safe_fetch_url(
     timeout_seconds: float = 12.0,
     max_redirects: int = 5,
     max_bytes: int = 2_097_152,
-    user_agent: str = "LeadForgeBot/1.0 (+https://leadforge.local/bot)",
+    user_agent: str = "ParsLeadBot/1.0 (+https://parslead.example/bot)",
     resolve_dns: bool = True,
 ) -> SafeFetchResponse:
     current_url, _ = validate_public_url(url, resolve_dns=resolve_dns)

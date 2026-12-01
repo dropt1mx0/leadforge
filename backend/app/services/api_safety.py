@@ -116,7 +116,7 @@ class APISafetyManager:
             return
         if self.redis is not None:
             minute_bucket = int(time.time() // 60)
-            rkey = f"leadforge:rl:{provider_key}:{minute_bucket}"
+            rkey = f"parslead:rl:{provider_key}:{minute_bucket}"
             try:
                 count = self.redis.incr(rkey)
                 if count == 1:

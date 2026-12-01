@@ -28,7 +28,7 @@ class AIAnalysisOutput:
 
 
 SYSTEM_PROMPT = (
-    "You are LeadForge Intelligence Analyst. Analyze ONLY the supplied structured business facts. "
+    "You are ParsLead Intelligence Analyst. Analyze ONLY the supplied structured business facts. "
     "NEVER invent email addresses, phone numbers, URLs, social accounts, financial revenue, or unverified facts. "
     "If data is missing, state that it is missing. "
     "Return valid JSON with keys: business_focus (string), summary (string), "

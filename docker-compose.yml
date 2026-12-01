@@ -1,28 +1,28 @@
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: leadforge-postgres
+    container_name: parslead-postgres
     environment:
-      POSTGRES_USER: ${POSTGRES_USER:-leadforge}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-leadforge_dev_pass}
-      POSTGRES_DB: ${POSTGRES_DB:-leadforge}
+      POSTGRES_USER: ${POSTGRES_USER:-parslead}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-parslead_dev_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-parslead}
     ports:
       - "5432:5432"
     volumes:
-      - leadforge_pgdata:/var/lib/postgresql/data
+      - parslead_pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-leadforge} -d ${POSTGRES_DB:-leadforge}"]
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-parslead} -d ${POSTGRES_DB:-parslead}"]
       interval: 5s
       timeout: 5s
       retries: 10
 
   valkey:
     image: valkey/valkey:8-alpine
-    container_name: leadforge-valkey
+    container_name: parslead-valkey
     ports:
       - "6379:6379"
     volumes:
-      - leadforge_valkeydata:/data
+      - parslead_valkeydata:/data
     healthcheck:
       test: ["CMD", "valkey-cli", "ping"]
       interval: 5s
@@ -33,11 +33,11 @@ services:
     build:
       context: ./backend
       dockerfile: Dockerfile
-    container_name: leadforge-backend
+    container_name: parslead-backend
     env_file:
       - .env
     environment:
-      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-leadforge}:${POSTGRES_PASSWORD:-leadforge_dev_pass}@postgres:5432/${POSTGRES_DB:-leadforge}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-parslead}:${POSTGRES_PASSWORD:-parslead_dev_pass}@postgres:5432/${POSTGRES_DB:-parslead}
       REDIS_URL: redis://valkey:6379/0
       CELERY_BROKER_URL: redis://valkey:6379/0
       CELERY_RESULT_BACKEND: redis://valkey:6379/1
@@ -60,11 +60,11 @@ services:
     build:
       context: ./backend
       dockerfile: Dockerfile
-    container_name: leadforge-worker
+    container_name: parslead-worker
     env_file:
       - .env
     environment:
-      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-leadforge}:${POSTGRES_PASSWORD:-leadforge_dev_pass}@postgres:5432/${POSTGRES_DB:-leadforge}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-parslead}:${POSTGRES_PASSWORD:-parslead_dev_pass}@postgres:5432/${POSTGRES_DB:-parslead}
       REDIS_URL: redis://valkey:6379/0
       CELERY_BROKER_URL: redis://valkey:6379/0
       CELERY_RESULT_BACKEND: redis://valkey:6379/1
@@ -82,7 +82,7 @@ services:
     build:
       context: ./frontend
       dockerfile: Dockerfile
-    container_name: leadforge-frontend
+    container_name: parslead-frontend
     env_file:
       - .env
     environment:
@@ -95,5 +95,5 @@ services:
         condition: service_healthy
 
 volumes:
-  leadforge_pgdata:
-  leadforge_valkeydata:
+  parslead_pgdata:
+  parslead_valkeydata:

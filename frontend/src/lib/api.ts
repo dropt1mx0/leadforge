@@ -1,4 +1,4 @@
-const TOKEN_KEY = "leadforge_access_token";
+const TOKEN_KEY = "parslead_access_token";
 
 export function getStoredToken(): string | null {
   if (typeof window === "undefined") return null;

@@ -169,7 +169,7 @@ def render_export_bytes(fmt: str, headers: list[str], rows: list[dict[str, objec
     fmt_lower = fmt.lower()
     if fmt_lower == "json":
         payload = json.dumps(rows, ensure_ascii=False, indent=2, default=str).encode("utf-8")
-        return payload, "application/json", "leadforge_export.json"
+        return payload, "application/json", "parslead_export.json"
 
     if fmt_lower == "csv":
         buf = io.StringIO()
@@ -177,12 +177,12 @@ def render_export_bytes(fmt: str, headers: list[str], rows: list[dict[str, objec
         writer.writeheader()
         for r in rows:
             writer.writerow({h: _safe_spreadsheet_cell(r.get(h, "")) for h in headers})
-        return buf.getvalue().encode("utf-8-sig"), "text/csv; charset=utf-8", "leadforge_export.csv"
+        return buf.getvalue().encode("utf-8-sig"), "text/csv; charset=utf-8", "parslead_export.csv"
 
     if fmt_lower == "xlsx":
         wb = openpyxl.Workbook()
         ws = wb.active
-        ws.title = "LeadForge Export"
+        ws.title = "ParsLead Export"
         ws.append(headers)
         for r in rows:
             ws.append([_safe_spreadsheet_cell(r.get(h, "")) for h in headers])
@@ -191,7 +191,7 @@ def render_export_bytes(fmt: str, headers: list[str], rows: list[dict[str, objec
         return (
             out.getvalue(),
             "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-            "leadforge_export.xlsx",
+            "parslead_export.xlsx",
         )
 
     raise ValueError(f"Unsupported export format '{fmt}'. Expected csv, xlsx, or json.")

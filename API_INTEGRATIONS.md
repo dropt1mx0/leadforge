@@ -1,4 +1,4 @@
-# LeadForge — External API Integrations & Safety Rules
+# ParsLead — External API Integrations & Safety Rules
 
 ## 1. Pluggable Provider Interfaces
 Business logic NEVER talks directly to vendor SDKs or hardcoded HTTP endpoints. Every external integration goes through two layers:
@@ -25,7 +25,7 @@ During execution:
 | `serper_search` | Serper Google Search API (`google.serper.dev/search`) | `SERPER_API_KEY` | Swappable drop-in search adapter |
 | `tavily_search` | Tavily Search API (`api.tavily.com/search`) | `TAVILY_API_KEY` | Swappable drop-in search adapter |
 
-If no search provider is configured, LeadForge explicitly marks search steps as `"Search provider not configured"` and continues executing **Website Scanner** + **Normalization** + **Lead Intelligence** on companies that already have a website or original data.
+If no search provider is configured, ParsLead explicitly marks search steps as `"Search provider not configured"` and continues executing **Website Scanner** + **Normalization** + **Lead Intelligence** on companies that already have a website or original data.
 
 ## 4. AI Providers
 | Provider Key | Usage | Environment Variable | Notes |
@@ -34,7 +34,7 @@ If no search provider is configured, LeadForge explicitly marks search steps as 
 | `anthropic_ai` | Structured company summary & gap analysis | `ANTHROPIC_API_KEY` | Messages API + grounded verification |
 | `gemini_ai` | Structured company summary & gap analysis | `GEMINI_API_KEY` | `generateContent` REST API |
 
-When no AI provider key is configured, LeadForge generates a clearly labeled **Deterministic Rule-Based Intelligence Summary** derived strictly from observed website scan signals and import metadata (zero fabricated claims).
+When no AI provider key is configured, ParsLead generates a clearly labeled **Deterministic Rule-Based Intelligence Summary** derived strictly from observed website scan signals and import metadata (zero fabricated claims).
 
 ## 5. Messaging Platform Safety (Official APIs Only)
 ### Telegram (`telegram_bot`)
@@ -53,4 +53,4 @@ When no AI provider key is configured, LeadForge generates a clearly labeled **D
 - **Discovery**: Only extracts published `invite.viber.com/...` / `chats.viber.com/...` / `viber://` links.
 
 ## 6. Legal & Compliance Notes
-- Imported datasets (such as Google Maps exports) remain governed by the user's source platform license and applicable data protection regulations. LeadForge preserves provenance and provides `consent_records` and `suppression_list` so teams can honor opt-outs and compliance boundaries.
+- Imported datasets (such as Google Maps exports) remain governed by the user's source platform license and applicable data protection regulations. ParsLead preserves provenance and provides `consent_records` and `suppression_list` so teams can honor opt-outs and compliance boundaries.

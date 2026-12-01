@@ -1,4 +1,4 @@
-# LeadForge — Implementation Status
+# ParsLead — Implementation Status
 
 **Last Updated:** 2026-12-01  
 **Current Status:** All Phases (1–11) Implemented & Verified

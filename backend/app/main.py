@@ -30,7 +30,7 @@ async def lifespan(app: FastAPI):
         with session_factory() as db:
             db.execute(text("SELECT 1"))
             seed_defaults(db)
-        logger.info("LeadForge API started in %s mode", settings.app_env)
+        logger.info("ParsLead API started in %s mode", settings.app_env)
     except Exception as exc:
         logger.warning("Startup DB seed skipped or failed: %s", exc)
     yield
@@ -41,7 +41,7 @@ def create_app() -> FastAPI:
     app = FastAPI(
         title=settings.app_name,
         version="0.1.0",
-        description="LeadForge B2B lead import, normalization, enrichment, and intelligence API",
+        description="ParsLead B2B lead import, normalization, enrichment, and intelligence API",
         lifespan=lifespan,
     )
 

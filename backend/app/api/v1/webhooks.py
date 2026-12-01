@@ -35,7 +35,7 @@ async def telegram_bot_webhook(
         return {
             "method": "sendMessage",
             "chat_id": (message.get("chat") or {}).get("id"),
-            "text": f"LeadForge Status: {companies} unique companies, {running_jobs} active scan jobs.",
+            "text": f"ParsLead Status: {companies} unique companies, {running_jobs} active scan jobs.",
         }
     return {"ok": True}
 

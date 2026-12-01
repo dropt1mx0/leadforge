@@ -1,7 +1,7 @@
-# LeadForge — Project Architecture
+# ParsLead — Project Architecture
 
 ## 1. Overview
-LeadForge is a production-oriented B2B lead import, deduplication, public-information enrichment, verification, and intelligence platform. It preserves raw imported source rows losslessly in PostgreSQL JSONB while building normalized company entities, enriched contacts with source provenance and confidence scoring, and configurable lead intelligence.
+ParsLead is a production-oriented B2B lead import, deduplication, public-information enrichment, verification, and intelligence platform. It preserves raw imported source rows losslessly in PostgreSQL JSONB while building normalized company entities, enriched contacts with source provenance and confidence scoring, and configurable lead intelligence.
 
 ## 2. Core Data Guarantees
 Every piece of business information is strictly separated into three immutable/layered tiers:

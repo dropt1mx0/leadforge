@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ShieldCheck } from "lucide-react";
+import { PixelLogo } from "@/components/PixelLogo";
 import { apiFetch, setStoredToken } from "@/lib/api";
 import type { User } from "@/lib/types";
 
@@ -64,11 +65,9 @@ export default function LoginPage() {
     <div className="flex min-h-screen items-center justify-center bg-[#0B0D10] px-4">
       <div className="w-full max-w-md rounded-lg border border-[#242B38] bg-[#11141A] p-7">
         <div className="mb-6 flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded bg-[#F97316] text-sm font-bold text-[#0B0D10]">
-            LF
-          </div>
+          <PixelLogo size={38} />
           <div>
-            <h1 className="text-lg font-semibold text-white">LeadForge</h1>
+            <h1 className="text-lg font-semibold text-white">ParsLead</h1>
             <p className="text-xs text-[#9CA3AF]">B2B Lead Intelligence &amp; Enrichment Platform</p>
           </div>
         </div>

@@ -47,7 +47,7 @@ def client(db_session: Session) -> Generator[TestClient, None, None]:
 @pytest.fixture()
 def auth_headers(db_session: Session) -> dict[str, str]:
     user = User(
-        email="tester@leadforge.example",
+        email="tester@parslead.example",
         full_name="Test Operator",
         password_hash=hash_password("SuperSecret123!"),
         role="admin",

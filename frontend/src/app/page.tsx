@@ -212,7 +212,7 @@ export default function DashboardPage() {
             </div>
           ) : (
             <div className="p-8 text-center text-xs text-[#6B7280]">
-              No imports yet. Upload CSV or XLSX tables to populate LeadForge.
+              No imports yet. Upload CSV or XLSX tables to populate ParsLead.
             </div>
           )}
         </section>

@@ -273,7 +273,7 @@ function LeadsContent() {
           processing_status: statusFilter || null,
           batch_id: batchId || null,
         },
-        `leadforge_export.${exportFormat}`
+        `parslead_export.${exportFormat}`
       );
       setNotice(`Exported ${exportFormat.toUpperCase()} file.`);
     } catch (err) {

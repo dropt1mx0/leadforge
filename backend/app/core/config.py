@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     )
 
     app_env: str = Field(default="development", alias="APP_ENV")
-    app_name: str = Field(default="LeadForge", alias="APP_NAME")
+    app_name: str = Field(default="ParsLead", alias="APP_NAME")
     app_secret_key: str = Field(
         default="change-this-to-a-long-random-secret-key-at-least-32-chars",
         alias="APP_SECRET_KEY",
@@ -25,10 +25,10 @@ class Settings(BaseSettings):
 
     bootstrap_admin_email: str | None = Field(default=None, alias="BOOTSTRAP_ADMIN_EMAIL")
     bootstrap_admin_password: str | None = Field(default=None, alias="BOOTSTRAP_ADMIN_PASSWORD")
-    bootstrap_admin_name: str = Field(default="LeadForge Admin", alias="BOOTSTRAP_ADMIN_NAME")
+    bootstrap_admin_name: str = Field(default="ParsLead Admin", alias="BOOTSTRAP_ADMIN_NAME")
 
     database_url: str = Field(
-        default="postgresql+psycopg://leadforge:leadforge_dev_pass@localhost:5432/leadforge",
+        default="postgresql+psycopg://parslead:parslead_dev_pass@localhost:5432/parslead",
         alias="DATABASE_URL",
     )
     redis_url: str = Field(default="redis://localhost:6379/0", alias="REDIS_URL")
@@ -41,7 +41,7 @@ class Settings(BaseSettings):
     scanner_max_response_bytes: int = Field(default=2_097_152, alias="SCANNER_MAX_RESPONSE_BYTES")
     scanner_respect_robots_txt: bool = Field(default=True, alias="SCANNER_RESPECT_ROBOTS_TXT")
     scanner_user_agent: str = Field(
-        default="LeadForgeBot/1.0 (+https://leadforge.local/bot)",
+        default="ParsLeadBot/1.0 (+https://parslead.example/bot)",
         alias="SCANNER_USER_AGENT",
     )
 

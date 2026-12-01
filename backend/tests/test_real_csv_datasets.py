@@ -8,8 +8,8 @@ from sqlalchemy.orm import Session
 from app.db.models import Company, RawImportRecord
 from app.services.import_engine import CANONICAL_FIELDS
 
-ENV_GMAPS_CSV = os.getenv("LEADFORGE_SAMPLE_GMAPS_CSV", "")
-ENV_ROOFING_CSV = os.getenv("LEADFORGE_SAMPLE_RU_CSV", "")
+ENV_GMAPS_CSV = os.getenv("PARSLEAD_SAMPLE_GMAPS_CSV", "")
+ENV_ROOFING_CSV = os.getenv("PARSLEAD_SAMPLE_RU_CSV", "")
 
 
 def _first_n_lines(path: Path, n: int) -> bytes:

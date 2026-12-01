@@ -85,7 +85,7 @@ export default function ImportsPage() {
         method: "POST",
         body: JSON.stringify({
           staging_id: preview.staging_id,
-          batch_name: batchName || "LeadForge Import",
+          batch_name: batchName || "ParsLead Import",
           default_category: defaultCategory || null,
           column_mappings: mappings,
         }),

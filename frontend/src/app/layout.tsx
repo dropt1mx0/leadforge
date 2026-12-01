@@ -21,7 +21,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "LeadForge — B2B Lead Intelligence & Enrichment",
+  title: "ParsLead — B2B Lead Intelligence & Enrichment",
   description: "Lossless lead import, deduplication, public contact enrichment, and lead intelligence.",
 };
 

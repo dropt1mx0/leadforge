@@ -1,4 +1,4 @@
-# LeadForge — Database Schema
+# ParsLead — Database Schema
 
 All tables use UUID primary keys (or BigInteger for high-volume append logs) and UTC timestamps (`TIMESTAMPTZ`).
 

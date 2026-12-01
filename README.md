@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./docs/banner.svg" alt="LeadForge — B2B Lead Import, Deduplication, Enrichment & Intelligence" width="100%" />
+  <img src="./docs/banner.svg" alt="ParsLead — B2B Lead Import, Deduplication, Enrichment & Intelligence" width="100%" />
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Deploy-Docker%20%7C%20Render-0B0D10?style=flat-square&logo=docker&logoColor=38BDF8&labelColor=161A22" alt="Docker" />
 </p>
 
-**LeadForge** is a full-stack B2B lead ingestion, deduplication, public-information enrichment, contact verification, and lead intelligence platform. It turns raw multi-source CSV/XLSX exports (such as Google Maps scraper tables) into a structured, auditable, export-ready company database without ever losing or overwriting original source data.
+**ParsLead** is a full-stack B2B lead ingestion, deduplication, public-information enrichment, contact verification, and lead intelligence platform. It turns raw multi-source CSV/XLSX exports (such as Google Maps scraper tables) into a structured, auditable, export-ready company database without ever losing or overwriting original source data.
 
 ---
 
@@ -76,7 +76,7 @@ flowchart LR
    docker compose up -d --build
    ```
 
-3. **Open LeadForge:**
+3. **Open ParsLead:**
    - **Web UI:** `http://localhost:3000`
    - **FastAPI Docs:** `http://localhost:8000/docs`
    - **Health Check:** `http://localhost:8000/health`
@@ -137,12 +137,12 @@ npm run build
 
 ## Deployment (Render)
 
-LeadForge includes a production-ready [render.yaml](./render.yaml) Blueprint provisioning:
-- Managed PostgreSQL database (`leadforge-db`)
-- Managed Valkey key-value store (`leadforge-valkey`)
-- FastAPI web service (`leadforge-backend`)
-- Celery worker service (`leadforge-worker`)
-- Next.js standalone web service (`leadforge-frontend`)
+ParsLead includes a production-ready [render.yaml](./render.yaml) Blueprint provisioning:
+- Managed PostgreSQL database (`parslead-db`)
+- Managed Valkey key-value store (`parslead-valkey`)
+- FastAPI web service (`parslead-backend`)
+- Celery worker service (`parslead-worker`)
+- Next.js standalone web service (`parslead-frontend`)
 
 ---
 

@@ -15,6 +15,7 @@ import {
   X,
 } from "lucide-react";
 import { apiFetch, clearStoredToken, getStoredToken } from "@/lib/api";
+import { PixelLogo } from "@/components/PixelLogo";
 import type { User } from "@/lib/types";
 
 const NAV_ITEMS = [
@@ -81,11 +82,9 @@ export function AppShell({
       {/* Desktop Sidebar */}
       <aside className="hidden w-60 shrink-0 flex-col border-r border-[#242B38] bg-[#11141A] lg:flex">
         <div className="flex h-14 items-center gap-2.5 border-b border-[#242B38] px-5">
-          <div className="flex h-7 w-7 items-center justify-center rounded bg-[#F97316] text-xs font-bold text-[#0B0D10]">
-            LF
-          </div>
+          <PixelLogo size={28} />
           <div>
-            <span className="text-sm font-semibold tracking-tight text-white">LeadForge</span>
+            <span className="text-sm font-semibold tracking-tight text-white">ParsLead</span>
             <span className="ml-1.5 rounded border border-[#242B38] bg-[#161A22] px-1.5 py-0.5 text-[10px] font-mono-tabular text-[#9CA3AF]">
               v1.0
             </span>
@@ -134,7 +133,10 @@ export function AppShell({
           <div className="fixed inset-0 bg-black/70" onClick={() => setMobileOpen(false)} />
           <aside className="relative z-10 flex w-64 flex-col border-r border-[#242B38] bg-[#11141A] p-4">
             <div className="mb-4 flex items-center justify-between">
-              <span className="font-semibold text-white">LeadForge</span>
+              <div className="flex items-center gap-2">
+                <PixelLogo size={24} />
+                <span className="font-semibold text-white">ParsLead</span>
+              </div>
               <button onClick={() => setMobileOpen(false)} className="text-[#9CA3AF] hover:text-white">
                 <X className="h-5 w-5" />
               </button>
