@@ -13,7 +13,7 @@
 - Implement CSV (UTF-8 BOM, UTF-8, CP1251 detection) and XLSX (`openpyxl`) parsers with multi-file support, upload size/MIME validation.
 - Implement auto-column mapper covering all 37 canonical fields (English & Russian headers + aliases) and arbitrary extra columns.
 - Implement `/api/v1/imports/preview` (header mapping + sample preview) and `/api/v1/imports/commit` (batch creation + lossless `raw_import_records` JSONB storage).
-- **Gate**: Tested against real `/home/dropt1m/gmapsdata/*.csv` (37 fields) and `/home/dropt1m/Загрузки/roofing_business_leads_clean.csv` (Russian headers + BOM) plus extra unknown columns without data loss.
+- **Gate**: Tested against 37-column Google Maps CSVs and Russian-header UTF-8 BOM CSVs/XLSXs plus arbitrary extra columns without data loss.
 
 ### Phase 3 — Normalization & Deduplication
 - Implement `normalizer.py`: E.164 phone parsing via `phonenumbers`, email normalization, URL/domain cleaning (UTM stripping, social URL separation), address/country parsing, company name & category normalization.

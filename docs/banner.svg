@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="LeadForge Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D10" />
+      <stop offset="60%" stop-color="#11141A" />
+      <stop offset="100%" stop-color="#161A22" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F97316" />
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0.15" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="14" fill="url(#bg)" stroke="#242B38" stroke-width="2" />
+
+  <!-- Subtle technical grid lines -->
+  <g stroke="#1C222D" stroke-width="1">
+    <line x1="0" y1="75" x2="1200" y2="75" />
+    <line x1="0" y1="150" x2="1200" y2="150" />
+    <line x1="0" y1="225" x2="1200" y2="225" />
+    <line x1="300" y1="0" x2="300" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="900" y1="0" x2="900" y2="300" />
+  </g>
+
+  <!-- Orange top accent bar -->
+  <rect x="64" y="54" width="110" height="4" rx="2" fill="url(#accentLine)" />
+
+  <!-- Brand Icon -->
+  <rect x="64" y="84" width="58" height="58" rx="10" fill="#F97316" />
+  <text x="93" y="122" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#0B0D10">LF</text>
+
+  <!-- Brand Title & Subtitle -->
+  <text x="142" y="114" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#F3F4F6">LeadForge</text>
+  <text x="142" y="144" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#9CA3AF">B2B Lead Import, Deduplication, Public Contact Enrichment &amp; Intelligence</text>
+
+  <!-- Right-side telemetry cards -->
+  <g transform="translate(830, 68)">
+    <rect width="306" height="164" rx="10" fill="#11141A" stroke="#242B38" stroke-width="1.5" />
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#6B7280">DATA INTEGRITY PIPELINE</text>
+
+    <circle cx="26" cy="60" r="4" fill="#F97316" />
+    <text x="40" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#F3F4F6">01  Raw JSONB (37+ fields)</text>
+
+    <circle cx="26" cy="90" r="4" fill="#38BDF8" />
+    <text x="40" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#F3F4F6">02  E.164 &amp; Safe Dedup</text>
+
+    <circle cx="26" cy="120" r="4" fill="#10B981" />
+    <text x="40" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#F3F4F6">03  SSRF-Safe Scan &amp; Verify</text>
+
+    <circle cx="26" cy="150" r="4" fill="#F59E0B" />
+    <text x="40" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#F3F4F6">04  Lead Score + AI Brief</text>
+  </g>
+
+  <!-- Bottom feature pills -->
+  <g transform="translate(64, 212)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    <rect x="0" y="0" width="136" height="28" rx="6" fill="#161A22" stroke="#242B38" />
+    <text x="68" y="18" text-anchor="middle" fill="#FB923C">Next.js 15 UI</text>
+
+    <rect x="148" y="0" width="136" height="28" rx="6" fill="#161A22" stroke="#242B38" />
+    <text x="216" y="18" text-anchor="middle" fill="#D1D5DB">FastAPI + Pydantic</text>
+
+    <rect x="296" y="0" width="142" height="28" rx="6" fill="#161A22" stroke="#242B38" />
+    <text x="367" y="18" text-anchor="middle" fill="#D1D5DB">PostgreSQL JSONB</text>
+
+    <rect x="450" y="0" width="144" height="28" rx="6" fill="#161A22" stroke="#242B38" />
+    <text x="522" y="18" text-anchor="middle" fill="#D1D5DB">Celery + Valkey</text>
+
+    <rect x="606" y="0" width="130" height="28" rx="6" fill="#161A22" stroke="#242B38" />
+    <text x="671" y="18" text-anchor="middle" fill="#10B981">SSRF Guarded</text>
+  </g>
+</svg>
