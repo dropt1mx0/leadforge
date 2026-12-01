@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #0b0d10;
+  --bg-surface: #11141a;
+  --bg-elevated: #161a22;
+  --bg-hover: #1d232e;
+  --border-subtle: #242b38;
+  --border-strong: #323c4e;
+  --text-primary: #f3f4f6;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+  --accent-orange: #f97316;
+  --accent-orange-hover: #fb923c;
+  --accent-orange-tint: rgba(249, 115, 22, 0.12);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), system-ui, sans-serif;
+    letter-spacing: -0.015em;
+  }
+
+  code,
+  pre,
+  .font-mono-tabular {
+    font-family: var(--font-mono), monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2d3646 #0b0d10;
+}
